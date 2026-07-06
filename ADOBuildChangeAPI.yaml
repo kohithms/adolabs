@@ -10,3 +10,4 @@ steps:
   inputs:
     targetType: 'inline'
     script: 'echo ''Hello world'''
+  enabled: true
