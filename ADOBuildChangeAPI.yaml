@@ -1,5 +1,7 @@
 
-trigger: true
+trigger:
+- refs/tags/ADO
+- refs/tags/Child1
 
 pool:
   vmImage: ubuntu-latest
