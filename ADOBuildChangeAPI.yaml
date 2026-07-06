@@ -1,6 +1,7 @@
 
 trigger:
 - refs/tags/ADO
+- refs/tags/Child1
 
 pool:
   vmImage: ubuntu-latest
@@ -11,3 +12,4 @@ steps:
   inputs:
     targetType: 'inline'
     script: 'echo ''Hello world'''
+  enabled: true
