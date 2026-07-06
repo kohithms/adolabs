@@ -1,5 +1,5 @@
 
-trigger: none
+trigger: true
 
 pool:
   vmImage: ubuntu-latest
